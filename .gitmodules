@@ -1,0 +1,7 @@
+[submodule "external/eigen"]
+	path = external/eigen
+	url = https://gitlab.com/libeigen/eigen.git
+	shallow = true
+[submodule "dataset"]
+	path = dataset
+	url = https://github.com/tannerchase5/ekf-dataset.git
