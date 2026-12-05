@@ -10,6 +10,12 @@ Repo setup & fetch dataset:
 git submodule update --init
 ```
 
+Python packages (Python 3.12):
+
+```
+pip install -r requirements.txt
+```
+
 
 ## Expand the dataset
 
@@ -27,3 +33,12 @@ cmake --build build --config Release
 ```
 
 Then run the built `expand_dataset` from the repo root .
+
+## Training notebooks
+
+1. `01_regression_all_inputs`: regression model, all inputs
+2. `02_regression_reduced`: regression model, reduced inputs
+3. `03_sequence_gru`: sequence model, GRU
+4. `04_sequence_cnn`: sequence model, CNN
+5. `05_sequence_cnn_gru`: sequence model, CNN + GRU
+6. `06_comparison`: comparison of all models
